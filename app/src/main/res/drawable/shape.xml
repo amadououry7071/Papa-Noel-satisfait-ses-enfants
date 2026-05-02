@@ -1,0 +1,5 @@
+<!-- res/drawable/button_round.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/blue_color"/> <!-- Couleur de fond (bleu ici) -->
+    <corners android:radius="100dp"/> <!-- Le rayon est suffisamment grand pour créer un cercle -->
+</shape>
